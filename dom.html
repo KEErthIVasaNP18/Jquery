@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom</title>
+    <script src="./script/jquery-3.7.1.js"></script>
+</head>
+
+<style>
+    .highlight{
+        background-color: black;
+        color: white;
+    }
+</style>
+
+<body>
+    <div class="content">old html</div>
+    <img id="logo" src="logo.png" alt="logo">
+    <input type="text" id="inpfield" value="old value">
+     
+
+    <div class="parent">
+          <p>text1</p>
+    </div>
+
+    <div class="toremove">
+        This will be removed
+    </div>
+
+    <div id="box">
+        content
+    </div>
+
+    <div id="box2" class="highlight">
+        content
+    </div>
+
+    <div id="box3" >
+        content
+    </div>
+<div id="box4" class="highlight">
+        content
+    </div>
+
+    <script>
+        $(document).ready(function(){
+
+            //html()
+            // $('.content').html('<h1>new html</h1>');
+
+            //text()
+            $('.content').text('New Text Content')
+
+            //attr()
+            $('#logo').attr('src','new-logo.png')
+            $('#logo').attr('alt','Logo boys')
+
+
+            //val()
+            $('#inpfield').val('new value')
+
+            //append()
+            $('.parent').append('<p>text</p>')
+          
+              //prepend()
+            $('.parent').prepend('<p>text0</p>')
+
+            //remove()
+            $('.toremove').remove()
+
+            //addclass()
+            $('#box').addClass('highlight')
+
+            //removeclass()
+            $('#box2').removeClass('highlight')
+
+            //toggleclass()
+            $('#box3').toggleClass('highlight')
+            $('#box4').toggleClass('highlight')
+
+        })
+    </script>
+
+</body>
+
+</html>
